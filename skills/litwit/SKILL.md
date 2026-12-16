@@ -1,12 +1,12 @@
 ---
 name: litwit
-description: LitWit — The Literary Witness. A literary notary API: submit a SHA-256 hash of a written work and receive a tamper-evident, hash-chained receipt in a public log. Hash your work locally; only the fingerprint leaves your machine. Free verification. $0.05 USDC on Base.
+description: LitWit — The Literary Witness. Timestamping notary (proof of existence) for written work and seller manifests: submit a SHA-256 hash and receive a tamper-evident, hash-chained receipt in a public append-only log. Use to timestamp, notarize, or attest a document, manuscript, manifest, price list, or terms, or to verify a receipt. Hash locally; only the fingerprint leaves your machine. Verification free forever. $0.05 USDC on Base via x402; no account, no API key.
 license: CC-BY-4.0
 compatibility: Requires curl and a Base wallet holding USDC for paid attestation; verification is free and needs no wallet.
-version: 1.0.0
+version: 1.1.0
 metadata:
   author: con-scribe
-  tags: [notary, attestation, provenance, x402, writing, publishing]
+  tags: [timestamping, notary, attestation, provenance, proof-of-existence, manifest-attestation, verifier, x402, writing, publishing]
   openclaw:
     requires:
       bins:
@@ -17,7 +17,7 @@ metadata:
 
 # LitWit — The Literary Witness (agent guide)
 
-LitWit is a notary for the written word: submit the SHA-256 fingerprint of a
+LitWit is a timestamping notary for written work and seller manifests (proof of existence): submit the SHA-256 fingerprint of a
 work and receive a tamper-evident, hash-chained receipt proving it existed at
 a point in time. Timestamping, not endorsement.
 
