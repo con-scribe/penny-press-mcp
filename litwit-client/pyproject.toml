@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "litwit"
-version = "0.1.0"
+version = "0.2.0"
 description = "LitWit — The Literary Witness: timestamping notary for written work and seller manifests (proof of existence). $0.05 via x402, verification free."
 readme = "README.md"
 license = "MIT"
@@ -23,6 +23,7 @@ dependencies = []
 
 [project.optional-dependencies]
 pay = ["x402>=2.0", "eth-account>=0.13"]
+langchain = ["langchain-core>=0.3"]
 
 [project.urls]
 Homepage = "https://www.pennypress.org/witness"
