@@ -53,3 +53,17 @@ at most once.
 
 Timestamping, not endorsement. Not copyright registration, not legal
 advice.
+
+## LangChain
+
+```bash
+pip install "litwit[langchain]"        # verify tool (free)
+pip install "litwit[langchain,pay]"    # + attest tool ($0.05/call)
+```
+
+```python
+from litwit.langchain import get_langchain_tools
+
+tools = get_langchain_tools()                      # litwit_verify
+tools = get_langchain_tools(private_key="0x...")   # + litwit_attest
+```
