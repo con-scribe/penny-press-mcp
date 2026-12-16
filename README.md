@@ -43,7 +43,7 @@ files. Paste the endpoint into your AI client:
   the $0.05 payment details.
 
 The Literary Witness module behind `witness_*` is open source (MIT) under
-[`litwit/`](./litwit/) — hash-chained, DNS-anchored timestamping for writers.
+[`litwit/`](./litwit/) — hash-chained, DNS-anchored timestamping (proof of existence) for writers, publishers, and verifier agents attesting seller manifests.
 
 LitWit is listed on [PayAPI Market](https://payapi.market/api/litwit-the-literary-witness)
 with a settlement-verified badge — PayAPI paid a real $0.05 attestation call
