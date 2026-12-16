@@ -1,0 +1,33 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "litwit"
+version = "0.1.0"
+description = "LitWit — The Literary Witness: timestamping notary for written work and seller manifests (proof of existence). $0.05 via x402, verification free."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+authors = [{ name = "Scribe", email = "con_scribe@protonmail.com" }]
+keywords = ["timestamping", "notary", "provenance", "proof-of-existence",
+            "attestation", "x402", "mcp", "agent", "manifest"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Security :: Cryptography",
+]
+dependencies = []
+
+[project.optional-dependencies]
+pay = ["x402>=2.0", "eth-account>=0.13"]
+
+[project.urls]
+Homepage = "https://www.pennypress.org/witness"
+Documentation = "https://www.pennypress.org/witness/skill.md"
+Repository = "https://github.com/con-scribe/penny-press-mcp"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/litwit"]
