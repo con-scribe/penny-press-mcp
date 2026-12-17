@@ -1,0 +1,10 @@
+interface:
+  display_name: "Penny Press — LitWit"
+  short_description: "Timestamping notary for written work and seller manifests; verification free."
+  brand_color: "#B87333"
+policy:
+  allow_implicit_invocation: true
+dependencies:
+  tools:
+    - type: mcp
+      value: "https://www.pennypress.org/mcp"
