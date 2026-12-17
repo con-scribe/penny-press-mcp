@@ -1,0 +1,10 @@
+interface:
+  display_name: "LitWit — The Literary Witness"
+  short_description: "Timestamping notary for written work and seller manifests. $0.05 USDC on Base via x402; verification free."
+  brand_color: "#B87333"
+policy:
+  allow_implicit_invocation: true
+dependencies:
+  tools:
+    - type: mcp
+      value: "https://www.pennypress.org/mcp"
