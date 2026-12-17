@@ -1,0 +1,10 @@
+interface:
+  display_name: "Penny Press — LitWit Writer"
+  short_description: "Witness your own writing: hash locally, attest via LitWit, keep the receipt."
+  brand_color: "#B87333"
+policy:
+  allow_implicit_invocation: true
+dependencies:
+  tools:
+    - type: mcp
+      value: "https://www.pennypress.org/mcp"
