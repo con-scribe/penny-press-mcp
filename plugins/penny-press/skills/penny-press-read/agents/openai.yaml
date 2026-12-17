@@ -1,0 +1,10 @@
+interface:
+  display_name: "Penny Press — Read"
+  short_description: "Read Penny Press essays on freedom, economics and philosophy via x402 micropayments."
+  brand_color: "#B87333"
+policy:
+  allow_implicit_invocation: true
+dependencies:
+  tools:
+    - type: mcp
+      value: "https://www.pennypress.org/mcp"
