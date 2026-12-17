@@ -1,0 +1,10 @@
+interface:
+  display_name: "Penny Press"
+  short_description: "Essays on freedom, economics and philosophy. Free for humans; pay-per-read for agents via x402."
+  brand_color: "#B87333"
+policy:
+  allow_implicit_invocation: true
+dependencies:
+  tools:
+    - type: mcp
+      value: "https://www.pennypress.org/mcp"
