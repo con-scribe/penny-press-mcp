@@ -1,9 +1,7 @@
 ![Penny Press logo](logo.png)
-[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/con-scribe/penny-press-mcp)
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/con-scribe/penny-press-mcp) [![Penny Press on x402-list](https://x402-list.com/badge/penny-press.svg)](https://x402-list.com/services/penny-press)
 
 # Penny Press — MCP Server
-
-[![Penny Press on x402-list](https://x402-list.com/badge/penny-press.svg)](https://x402-list.com/services/penny-press)
 
 **Free for humans. Pennies for machines.**
 
