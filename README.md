@@ -3,6 +3,8 @@
 
 # Penny Press — MCP Server
 
+[![Penny Press on x402-list](https://x402-list.com/badge/penny-press.svg)](https://x402-list.com/services/penny-press)
+
 **Free for humans. Pennies for machines.**
 
 Penny Press ([pennypress.org](https://www.pennypress.org)) is a pseudonymous
