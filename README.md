@@ -1,5 +1,5 @@
 ![Penny Press logo](logo.png)
-[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/con-scribe/penny-press-mcp) [![Penny Press on x402-list](https://x402-list.com/badge/penny-press.svg)](https://x402-list.com/services/penny-press)
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/con-scribe/penny-press-mcp) [![Penny Press on x402-list](https://x402-list.com/badge/penny-press.svg)](https://x402-list.com/services/penny-press) [![Penny Press Kin Score on APIs.io](https://apis.io/badge/pennypress-org.svg)](https://apis.io/providers/pennypress-org/)
 
 # Penny Press — MCP Server
 
