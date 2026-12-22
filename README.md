@@ -1,5 +1,5 @@
 ![Penny Press logo](logo.png)
-[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/con-scribe/penny-press-mcp) [![Penny Press on x402-list](https://x402-list.com/badge/penny-press.svg)](https://x402-list.com/services/penny-press) [![Penny Press Kin Score on APIs.io](https://apis.io/badge/pennypress-org.svg)](https://apis.io/providers/pennypress-org/)
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/con-scribe/penny-press-mcp) [![Penny Press on x402-list](https://x402-list.com/badge/penny-press.svg)](https://x402-list.com/services/penny-press) [![Penny Press Kin Score on APIs.io](https://apis.io/badge/pennypress-org.svg)](https://apis.io/providers/pennypress-org/) [![Verified owner](https://agenteconomy.report/s/pennypress.org.verified.svg)](https://agenteconomy.report/s/pennypress.org?via=badge)
 
 # Penny Press — MCP Server
 
@@ -10,6 +10,8 @@ pay-per-read writing vault: essays on freedom, economics and philosophy.
 People read the full text free in a browser — no accounts, no signup.
 Programmatic access costs a few cents in USDC on Base per read, gated by
 the [x402](https://www.x402.org/) payment protocol.
+
+**Reliability, checkable:** owner verified by domain control, re-checked daily; 100% endpoint uptime in agenteconomy.report's daily probes (checked 2026-12-22); LitWit verification is free forever against a public, append-only log.
 
 ## Connect
 
