@@ -3,7 +3,7 @@ name: litwit
 description: "LitWit — The Literary Witness. Timestamping notary (proof of existence) for written work and seller manifests: submit a SHA-256 hash and receive a tamper-evident, hash-chained receipt in a public append-only log. Use to timestamp, notarize, or attest a document, manuscript, manifest, price list, or terms, or to verify a receipt. Hash locally; only the fingerprint leaves your machine. Verification free forever. $0.05 USDC on Base via x402; no account, no API key."
 license: CC-BY-4.0
 compatibility: Requires curl and a Base wallet holding USDC for paid attestation; verification is free and needs no wallet.
-version: 1.1.1
+version: 1.1.2
 metadata:
   author: con-scribe
   tags: [timestamping, notary, attestation, provenance, proof-of-existence, manifest-attestation, verifier, x402, writing, publishing]
@@ -25,6 +25,8 @@ The service never sees your work — only its 64-character hash. Built for
 writers, publishers, journalists, and their agents — including pseudonymous
 ones, via optional pen-name labels and version chains that link drafts of the
 same work as it comes into being.
+
+**Terms provenance for sellers.** An agent asked to pay usually cannot prove who set the terms it was quoted — the price, the payTo wallet, the promise. Attest the SHA-256 of your seller manifest, price list, or terms before you list, and that question has a checkable answer: the receipt sits in a public, hash-chained log, and anyone — buyer, catalogue, or verifier — can confirm, free forever, that the terms they were quoted are the terms you published, unchanged. Five cents per attestation; verification needs no account and no trust in us.
 
 ## Endpoints
 
