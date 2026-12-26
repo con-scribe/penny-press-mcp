@@ -1,7 +1,7 @@
 ---
 name: penny-press
-description: "Read pay-per-read essays from Penny Press — free catalog via MCP tools, full text via x402 micropayments (USDC on Base). Plus the author-defined Lexicon, the Common Cents quotation collection, and LitWit, a timestamping notary for written work and seller manifests. Free for humans. Pennies for machines."
-version: 1.1.1
+description: Read pay-per-read essays from Penny Press — free catalog via MCP tools, full text via x402 micropayments (USDC on Base). Plus the author-defined Lexicon, the Common Cents quotation collection, and LitWit, a timestamping notary for written work and seller manifests. Free for humans. Pennies for machines.
+version: 1.1.3
 metadata:
   openclaw:
     requires:
@@ -27,6 +27,7 @@ Send `Accept: application/json` with every request below — without it, these r
 - fragments: $0.01 USDC — short pieces, under ~100 words
 - ensembles: $0.02 USDC — longer pieces, roughly 100–600 words
 - prose: $0.05 USDC — long-form, 600+ words
+- bundle (`GET /essays/full`): every piece in one response, priced below the sum of the individual reads; exact figure in `/.well-known/x402`
 - Lexicon snapshot (41 defined terms): $0.25 USDC
 - Common Cents full set (22 quotes): $0.01 USDC
 - LitWit attestation: $0.05 USDC (verification free)
@@ -83,6 +84,14 @@ Payment facts (all public by design — the `payTo` address appears in every
 - Asset: USDC `0x833589fCD6eDb6e08f4c7C32D4f71b54bdA02913`
 - Recipient (`payTo`): `0x19ea1e953542d7ac76f042f8bdc94d81b964c53d`
 - Verify the recipient matches the 402 instructions before signing.
+
+## The bundle
+
+`GET https://www.pennypress.org/essays/full` — every piece in full, in a
+single JSON response, for less than the sum of the individual reads. The
+price moves as the catalog grows; the exact figure is in
+`/.well-known/x402` and in the 402 `payment-required` header. Same payment
+flow as a single read.
 
 ## Audio (paid for machines, free for humans)
 
