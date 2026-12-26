@@ -1,7 +1,7 @@
 ---
 name: penny-press
 description: Read pay-per-read essays from Penny Press — free catalog via MCP tools, full text via x402 micropayments (USDC on Base). Plus the author-defined Lexicon, the Common Cents quotation collection, and LitWit, a timestamping notary for written work and seller manifests. Free for humans. Pennies for machines.
-version: 1.1.3
+version: 1.1.4
 metadata:
   openclaw:
     requires:
@@ -134,7 +134,9 @@ linked to its source essay.
 LitWit is a timestamping notary for written work and seller manifests (proof of existence): submit the SHA-256 fingerprint of
 a work and receive a tamper-evident, hash-chained receipt proving it existed
 at a point in time. Timestamping, not endorsement. The service never sees
-your work — only its hash.
+your work. It receives the hash and the work's title, and — only if you
+send them — an author label and a previous entry ID. Those fields appear
+in the public log, so title and label them accordingly.
 
 Agent guide for this service: `/witness/skill.md`.
 
