@@ -4,7 +4,9 @@ Timestamping notary for written work and seller manifests (proof of
 existence). Submit a SHA-256 hash, receive a tamper-evident,
 hash-chained receipt in a public append-only log. Verification is free
 forever; attestation costs $0.05 USDC on Base via x402. No account, no
-API key; the service never sees your work — only its fingerprint.
+API key; the service never sees your work. It receives the hash
+and title, plus an optional author label / previous entry ID, all shown
+in the public log.
 
 Quick start (free verification, no wallet needed):
 
@@ -28,7 +30,7 @@ import urllib.request
 from pathlib import Path
 from typing import Any, Optional, Union
 
-__version__ = "0.2.0"
+__version__ = "0.2.1"
 __all__ = [
     "attest",
     "attest_file",
