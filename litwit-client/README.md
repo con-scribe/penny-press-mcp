@@ -4,7 +4,9 @@ Timestamping notary for written work and seller manifests (proof of
 existence). Submit a SHA-256 hash, receive a tamper-evident,
 hash-chained receipt in a public append-only log. **$0.05 USDC on Base
 via [x402](https://x402.org); verification free forever.** No account,
-no API key — the service never sees your work, only its fingerprint.
+no API key — the service never sees your work. It receives the
+hash and title, plus an optional author label / previous entry ID, all
+shown in the public log.
 
 Built for writers, publishers, and verifier agents: attest a manuscript,
 a seller manifest, a price list, or terms once, and any later change is
